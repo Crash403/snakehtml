@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SNAKE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>SNAKE</h1>
+      <div class="stats">
+        <div class="stat-row">
+          <span class="stat-label">Score</span>
+          <span class="stat-value" id="score">0</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Best</span>
+          <span class="stat-value" id="best">0</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Level</span>
+          <span class="stat-value" id="level">1</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="canvas"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="overlay-title" id="overlay-title">SNAKE</div>
+        <div class="overlay-score" id="overlay-score" style="display:none">
+          SCORE &nbsp;<span id="final-score">0</span>
+        </div>
+        <button class="start-btn" id="start-btn">[ PRESS START ]</button>
+        <div class="footer blink" style="font-size:9px;color:#1a5a1a;letter-spacing:2px;">▶ ARROWS / WASD TO MOVE</div>
+      </div>
+    </div>
+
+    <div class="dpad">
+      <button class="dpad-btn up" data-dir="UP">▲</button>
+      <button class="dpad-btn left" data-dir="LEFT">◀</button>
+      <button class="dpad-btn right" data-dir="RIGHT">▶</button>
+      <button class="dpad-btn down" data-dir="DOWN">▼</button>
+    </div>
+
+    <div class="footer">
+      ARROWS / WASD — MOVE &nbsp;|&nbsp; P — PAUSE
+    </div>
+  </div>
+
+</body>
+
+</html>
